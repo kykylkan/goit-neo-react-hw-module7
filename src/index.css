@@ -1,0 +1,10 @@
+:root { font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; line-height: 1.5; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 2rem; background: #f6f7fb; color: #111; }
+.container { max-width: 720px; margin: 0 auto; }
+.card { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.06); }
+h1 { margin-top: 0; }
+.row { display: flex; gap: 12px; align-items: center; }
+small.muted { color: #666; }
+button { cursor: pointer; }
+input { font-size: 16px; padding: 8px 10px; border-radius: 10px; border: 1px solid #ddd; outline: none; }
